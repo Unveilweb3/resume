@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack Goodridge — Talent Acquisition Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1a1916;
+  --ink2:#5a5850;
+  --ink3:#9a9690;
+  --bg:#faf9f6;
+  --bgcard:#ffffff;
+  --border:#e8e4dc;
+  --accent:#c94c2e;
+  --accent2:#e8835a;
+  --tag-bg:#f0ece4;
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'DM Sans','Helvetica Neue',sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:#f0ede6;
+    --ink2:#b0aba0;
+    --ink3:#706c65;
+    --bg:#16150f;
+    --bgcard:#1e1d17;
+    --border:#2e2c24;
+    --tag-bg:#252318;
+    --accent:#e86040;
+    --accent2:#f09070;
+  }
+}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6;min-height:100vh;}
+.page{max-width:780px;margin:0 auto;padding:0 24px 80px}
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--border);margin-bottom:48px}
+.hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.hero-eyebrow::before{content:'';display:inline-block;width:24px;height:1.5px;background:var(--accent)}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,8vw,62px);font-weight:400;line-height:1.08;letter-spacing:-.02em;margin-bottom:20px;color:var(--ink)}
+.hero h1 em{font-style:italic;color:var(--accent2)}
+.hero-tagline{font-size:16px;color:var(--ink2);max-width:560px;line-height:1.75;margin-bottom:28px}
+.hero-links{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:8px 16px;border-radius:100px;border:1px solid var(--border);color:var(--ink2);text-decoration:none;background:var(--bgcard);transition:border-color .2s,color .2s,transform .15s}
+.pill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.pill-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.pill-primary:hover{background:#b03a20;border-color:#b03a20;color:#fff}
+.section-label{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.section-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;margin-bottom:56px}
+.stat-card{background:var(--bgcard);border:1px solid var(--border);border-radius:12px;padding:20px}
+.stat-card .num{font-family:var(--serif);font-size:36px;line-height:1;color:var(--ink);margin-bottom:4px}
+.stat-card .num em{font-style:normal;color:var(--accent)}
+.stat-card .lbl{font-size:12px;color:var(--ink3)}
+.skills-block{margin-bottom:56px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:5px 11px;border-radius:100px;background:var(--tag-bg);color:var(--ink2);border:1px solid var(--border)}
+.exp-block{margin-bottom:56px}
+.exp-item{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--border)}
+.exp-item:first-child{border-top:1px solid var(--border)}
+@media(max-width:560px){.exp-item{grid-template-columns:1fr}}
+.exp-meta{font-size:13px;color:var(--ink3);line-height:1.7}
+.exp-meta strong{display:block;color:var(--ink);font-weight:500;margin-bottom:2px;font-size:13px}
+.exp-meta .date-range{display:inline-block;font-size:11px;padding:3px 10px;background:var(--tag-bg);border:1px solid var(--border);border-radius:100px;color:var(--ink3);margin-top:8px}
+.exp-role{font-family:var(--serif);font-size:22px;font-weight:400;color:var(--ink);margin-bottom:4px;line-height:1.2}
+.exp-company-link{font-size:12px;color:var(--accent);text-decoration:none;font-weight:500;letter-spacing:.05em;text-transform:uppercase;margin-bottom:14px;display:inline-block}
+.exp-company-link:hover{text-decoration:underline}
+.exp-bullets{list-style:none;padding:0}
+.exp-bullets li{font-size:14px;color:var(--ink2);padding:4px 0 4px 18px;position:relative;line-height:1.65}
+.exp-bullets li::before{content:'';position:absolute;left:0;top:12px;width:6px;height:6px;border-radius:50%;background:var(--accent2)}
+.exp-bullets li strong{color:var(--ink);font-weight:500}
+.tools-block{margin-bottom:56px}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tool-card{background:var(--bgcard);border:1px solid var(--border);border-radius:16px;padding:24px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s;display:block;position:relative;overflow:hidden}
+.tool-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.tool-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.tool-card:hover::before{transform:scaleX(1)}
+.tool-icon{width:40px;height:40px;border-radius:10px;background:var(--tag-bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:16px}
+.tool-name{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);margin-bottom:6px;line-height:1.2}
+.tool-desc{font-size:13px;color:var(--ink2);line-height:1.6;margin-bottom:14px}
+.tool-cta{font-size:12px;font-weight:500;color:var(--accent);letter-spacing:.05em;text-transform:uppercase;display:flex;align-items:center;gap:4px}
+.tool-cta::after{content:'→';transition:transform .2s}
+.tool-card:hover .tool-cta::after{transform:translateX(4px)}
+.contact-block{background:var(--ink);border-radius:20px;padding:40px;text-align:center}
+.contact-block h2{font-family:var(--serif);font-size:30px;font-weight:400;color:var(--bg);margin-bottom:24px;line-height:1.2}
+.contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.contact-pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:10px 20px;border-radius:100px;border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.7);text-decoration:none;transition:border-color .2s,color .2s}
+.contact-pill:hover{border-color:rgba(255,255,255,.5);color:#fff}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <p class="hero-eyebrow">Talent Acquisition Partner</p>
+    <h1>Jack<br>Goodridge.<br><em>Recruiter.</em></h1>
+    <p class="hero-tagline">High-achieving and innovative talent acquisition professional with over a decade of experience building high-performing teams for world-renowned businesses, fintech unicorns and blockchain startups.</p>
+    <div class="hero-links">
+      <a class="pill pill-primary" href="https://www.linkedin.com/in/jackgoodridge" target="_blank">LinkedIn →</a>
+      <a class="pill" href="https://www.unveilrecruitment.com" target="_blank">UNVEIL</a>
+      <a class="pill" href="https://twitter.com/unveilweb3" target="_blank">Twitter / X</a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="num"><em>20+</em></div>
+      <div class="lbl">Blockchain projects headhunted globally</div>
+    </div>
+    <div class="stat-card">
+      <div class="num"><em>40+</em></div>
+      <div class="lbl">Podcast episodes recorded</div>
+    </div>
+    <div class="stat-card">
+      <div class="num"><em>12K+</em></div>
+      <div class="lbl">LinkedIn followers</div>
+    </div>
+    <div class="stat-card">
+      <div class="num"><em>42+</em></div>
+      <div class="lbl">Recommendations on LinkedIn</div>
+    </div>
+    <div class="stat-card">
+      <div class="num"><em>250+</em></div>
+      <div class="lbl">Community meetup attendees across 15 events</div>
+    </div>
+  </div>
+
+  <section class="skills-block">
+    <p class="section-label">Skills</p>
+    <div class="tags">
+      <span class="tag">Passive & active candidate sourcing</span>
+      <span class="tag">Team leadership</span>
+      <span class="tag">Recruitment advisory</span>
+      <span class="tag">Hiring process improvement</span>
+      <span class="tag">Employer value proposition</span>
+      <span class="tag">Stakeholder management</span>
+      <span class="tag">Data-led decision making</span>
+      <span class="tag">LinkedIn Recruiter</span>
+      <span class="tag">Ashby</span>
+      <span class="tag">Various ATS</span>
+      <span class="tag">Public speaking</span>
+      <span class="tag">Claude</span>
+      <span class="tag">Dripify</span>
+      <span class="tag">Juicebox</span>
+      <span class="tag">Happenstance</span>
+    </div>
+  </section>
+
+  <section class="exp-block">
+    <p class="section-label">Experience</p>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <strong>Morpho</strong>
+        <span class="date-range">Nov 2025 – Now</span>
+      </div>
+      <div class="exp-content">
+        <p class="exp-role">Interim Talent Manager</p>
+        <a class="exp-company-link" href="https://morpho.org" target="_blank">morpho.org ↗</a>
+        <ul class="exp-bullets">
+          <li>Delivered <strong>80+ high-quality candidates</strong> across engineering, protocol, marketing, product, risk, BD, legal, data, and people functions — 75%+ progressing to interview, a <strong>200% increase</strong> in effective hiring output</li>
+          <li>Designed and implemented a new referral programme, more than <strong>doubling high-quality referrals</strong> from ~30 to 65+ per month, establishing referrals as a core sourcing channel</li>
+          <li>Rebuilt the HR screening process, materially improving candidate signal quality and reducing time spent by hiring managers on low-fit profiles</li>
+          <li>Audited existing talent and people processes, contributing to improvements across offer acceptance rates, candidate experience, and process consistency</li>
+          <li>Led talent pool cleanup and data restructuring to support <strong>migration to Ashby</strong>, ensuring scalability and long-term usability of the talent database</li>
+          <li>Supported exploratory initiatives including candidate experience NPS measurement, offer-process optimisation, and evaluation of AI-driven recruitment tools</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <strong>Unveil Group</strong>
+        <span class="date-range">2022 – Now</span>
+      </div>
+      <div class="exp-content">
+        <p class="exp-role">Founder / Lead Recruiter</p>
+        <a class="exp-company-link" href="https://unveilrecruitment.com" target="_blank">unveilrecruitment.com ↗</a>
+        <ul class="exp-bullets">
+          <li>Founded a <strong>Web3-specific recruitment agency</strong> focusing on headhunting passive talent for 20+ blockchain projects globally — software engineering, smart contract engineering, product, marketing, community, ecosystem, and BD</li>
+          <li>Created advisory boards of 8+ for AI projects remotely</li>
+          <li>Advised multiple blockchain startups on talent acquisition, candidate attraction, and interview processes</li>
+          <li>Optimised hiring strategies using data-led decision-making to improve time to hire and CV-to-placement ratios, saving projects hundreds of hours across multiple clients simultaneously</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <strong>Third Republic</strong>
+        <span class="date-range">2018 – 2022</span>
+      </div>
+      <div class="exp-content">
+        <p class="exp-role">Multiple titles</p>
+        <ul class="exp-bullets">
+          <li><strong>Recruitment Lead, Germany</strong> — promoted to lead within the largest and highest-performing team at Third Republic; hosted regular group and individual training sessions; headhunted candidates across Germany and Europe</li>
+          <li><strong>Head of Recruitment, Key Accounts</strong> — scaled global businesses, fintech unicorns, and blockchain projects by 20–150+ people each per year; clients included Deloitte, Capgemini, PA Consulting, Vinted, TapTap Send, Paddle, and Elliptic; led and managed a team of 8; got new consultants to first placement <strong>~50% faster</strong> than any other manager in the business</li>
+          <li><strong>Senior Consultant</strong> — permanent architecture and software engineering vacancies; created <em>Architecture Republic</em>, a community meetup series in partnership with hiring clients</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <strong>SThree</strong>
+        <span class="date-range">2014 – 2018</span>
+      </div>
+      <div class="exp-content">
+        <p class="exp-role">Recruitment Consultant</p>
+        <ul class="exp-bullets">
+          <li>Recruiting freelance software engineering and marketing professionals into public sector clients across the UK</li>
+          <li>Achieved a contract book of <strong>£6K GP/week</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools-block">
+    <p class="section-label">Tools I've built</p>
+    <div class="tools-grid">
+      <a class="tool-card" href="https://unveilweb3.github.io/unveil-github-talent-scout/unveil-talent-scout.html" target="_blank">
+        <div class="tool-icon">⚡</div>
+        <p class="tool-name">GitHub Talent Scout</p>
+        <p class="tool-desc">A sourcing tool that searches GitHub to find developers by language, location, and activity — built to surface passive technical candidates that don't appear on LinkedIn.</p>
+        <span class="tool-cta">Open tool</span>
+      </a>
+      <a class="tool-card" href="https://jobscanner-production.up.railway.app/" target="_blank">
+        <div class="tool-icon">🔍</div>
+        <p class="tool-name">Job Scanner</p>
+        <p class="tool-desc">A tool for scanning and analysing job descriptions to extract key requirements, skills, and hiring signals quickly.</p>
+        <span class="tool-cta">Open tool</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="contact-block">
+    <h2>Get in touch.</h2>
+    <div class="contact-links">
+      <a class="contact-pill" href="https://www.linkedin.com/in/jackgoodridge" target="_blank">LinkedIn ↗</a>
+      <a class="contact-pill" href="https://www.unveilrecruitment.com" target="_blank">unveilrecruitment.com ↗</a>
+      <a class="contact-pill" href="https://twitter.com/unveilweb3" target="_blank">Twitter / X ↗</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
